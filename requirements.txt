@@ -1,0 +1,36 @@
+# Core LangChain framework
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mistralai
+
+# Vector store
+faiss-cpu
+tiktoken
+sentence-transformers
+
+# Environment & configs
+python-dotenv
+pydantic
+
+# YouTube transcript + web data
+youtube-transcript-api
+beautifulsoup4
+lxml
+requests
+httpx
+aiohttp
+
+# Optional document parsing (for future support)
+unstructured
+PyPDF2
+pdfminer.six
+
+# Web / API deployment
+fastapi
+uvicorn
+
+# Utility
+jsonschema
+grandalf
